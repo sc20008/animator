@@ -1,0 +1,21 @@
+Aurora Stage keeps the Bone / ColorLine / Arc / Heart language and studio rack
+(kaleidoscope folds, neon glow, loop, restart), and ships four original
+drawings instead of the stock demos.
+
+1. i_heart_cs61a — Diwali-style rangoli borders grow along the four sides
+   (top, bottom, left, right) and stay out of the center. In the middle, clear
+   block lettering spells I, then a solid filled red Heart, then CS61A. The
+   shape slider only deepens the side rangoli, never covering the message.
+
+2. intricate_kaleidoscope — Layered petal rings, Bone spokes, cross-lattice
+   ColorLines, and concentric Arc halos. Petal count and ring depth track the
+   shape slider. Best with 6× or 8× folds and Glow on for a dense mandala.
+
+3. campanile_berkeley — A scenic Campanile with bold gold “UC BERKELEY” across
+   the top, fluffy multi-bump clouds, stone shaft, clock belfry, spire, pine
+   groves, hills, sun, walkway, and birds. The shape slider shifts dusk and
+   drifts the clouds/sun.
+
+4. coral_reef — An underwater scene: water bands, sand bed, reef banks, branching
+   Bone corals with Arc tips, anemones, swaying seaweed, a school of fish, and
+   rising bubbles. The shape slider sways plants and shifts the fish/bubbles.
